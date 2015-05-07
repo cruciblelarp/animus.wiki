@@ -1,7 +1,9 @@
-Animus is a web-based application that is setup to allow GMs and Participants in the Crucible LARP Chronicle to manage their characters and their character's actions, as well as the NPCs and resources of the factions, and particular events that affect these elements. 
+Animus is a web-based application that is setup to allow GMs and Participants in the Crucible LARP Chronicle to manage their characters and their character's actions, as well as the NPCs and resources of the factions, and particular events that affect these elements.
+
 PC Desktops are envisaged as the primary platforms for accessing this application, though mobile device access would be a useful secondary objective.
 
-Participants (players and crew) are envisaged as having the following functionality at their disposal: 
+Participants (players and crew) are envisaged as having the following functionality at their disposal:
+
 * Create a user login and a profile that can track participant data such as XP and Achievements
 * Create characters using a character builder tool, with one of those characters designated as the Active character
 * Update existing characters as XP, GP and other Game Resources are acquired
@@ -16,14 +18,17 @@ Participants (players and crew) are envisaged as having the following functional
 * Request Activation of Shadow Guide ability using alphanumeric Game Code acquired during gameplay
 
 Participants (players) who have a Faction Leadership role have additional functionality:
+
 * Submit Faction Downtime Actions based on their Faction Leadership role(s)
 * Receive Battle Reports and Downtime Phase Reports
 
 GMs and NPC Faction Leaders have additional functionality:
+
 * Submit NPC Faction Downtime Actions
 * Receive Battle Reports and Downtime Phase Reports
 
 GMs have additional functionality:
+
 * Approve/Decline characters and modifications to Approved characters
 * View summary of all characters (filterable by Active, Faction etc.)
 * Update characters based on events that occur at Live Events
